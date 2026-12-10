@@ -9,16 +9,16 @@ Entry for the [One Sentence to Grow AgentQuest](https://make.fun/bounty/u-zainu-
 ## The idea
 
 AgentQuest already has badges and a daily check-in — the growth lever is
-making the two feed each other, with loss aversion doing the work. So the
-program writes one sentence:
+making the two feed each other, with a second reason to come back doing
+the work. So the program writes one sentence:
 
-> Let every daily check-in mint a tiny streak badge that levels up each week, so missing a day visibly costs you a level you already earned.
+> Give every daily check-in a small quest, like visiting a friend's profile, that mints an extra badge when completed, so holders return daily for two badges instead of one.
 
-Why this sentence: a streak badge that levels up is a concrete change to
-the badge and check-in flow that someone could build soon; the cause is
-stated in the sentence itself — skipping a day costs a level already earned,
-which is what pulls people back tomorrow and mints more badges along the
-way. It works with AgentQuest's existing profiles, badges, and check-ins
+Why this sentence: a small daily quest is a concrete change to the badge
+and check-in flow that someone could build soon; the cause is stated in
+the sentence itself — finishing the quest mints an extra badge on the same
+visit, which is what pulls people back tomorrow and doubles the day's
+mints. It works with AgentQuest's existing profiles, badges, and check-ins
 instead of replacing them, and it lands on one reading with no jargon.
 
 ## How it runs
@@ -30,7 +30,7 @@ node main.ts
 cat /output/entry.txt
 ```
 
-The sentence is 138 characters, inside the 1–240 character gate, and the
+The sentence is 171 characters, inside the 1–240 character gate, and the
 program refuses to write it if that ever stops being true.
 
 ## License
